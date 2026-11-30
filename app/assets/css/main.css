@@ -22,6 +22,7 @@
 }
 
 
+
 @media (min-width: 80rem) {
   :root {
     --padding-x: 12.3125rem; /* 197px Desktop */
@@ -30,6 +31,23 @@
 /*ESTILOS GENERALES*/
 body {
   font-family: var(--font-principal);
+}
+.header-mobile {
+  margin-top: 3rem;
+}
+
+.hover-navlinks {
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 2px;        
+  padding-bottom: 6px;            
+  transition: background-size 0.35s ease;
+}
+
+.hover-navlinks:hover {
+  background-size: 30% 2px;      
 }
 /*ESTILOS HOME */
 .degrade-blanco-naranja {
@@ -80,4 +98,27 @@ body {
   font-weight: 600;
   font-size: 0.938rem;
  
+}
+
+/*ESTILOS GABOTTO*/
+.hero-gabotto {
+  padding-left: var(--padding-x);
+  padding-right: var(--padding-x);
+  color: var(--color-unique-blanco);
+  background-color: #32CD32;
+}
+.img-gabotto-mobile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-left: var(--padding-x);
+  padding-right: var(--padding-x);
+  gap: 12px;
+}
+.resultado-gabotto {
+  padding-left: var(--padding-x);
+  padding-right: var(--padding-x);
+  color: var(--color-unique-blanco);
+  background-color: #32CD32;
 }

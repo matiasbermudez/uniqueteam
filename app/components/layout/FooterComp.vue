@@ -61,5 +61,6 @@ import { socialLinks } from "~/assets/constants";
         </NuxtLink>
       </div>
     </article>
+    <h3 class="text-[3.688rem] font-extrabold pt-[10rem] pb-[5.5rem] md:hidden">Unique Team</h3>
   </footer>
 </template>

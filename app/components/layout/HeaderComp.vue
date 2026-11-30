@@ -22,10 +22,16 @@ onUnmounted(() => {
 
 <template>
   <header
-    class="sticky top-0 z-50 w-full bg-transparent transition-colors duration-300 py-[0.875rem] flex justify-between items-center 
-          md:flex md:justify-between  "
-    :class="scrolled ? 'bg-unique-blanco/95' : 'bg-transparent'"
+    class="sticky top-5 z-50 mb-4 py-[0.875rem] flex justify-between items-center transition-all duration-300 ease-in-out header-mobile md:flex md:justify-between  md:top-0  bg-unique-blanco/95 rounded-4xl md:rounded-none  "
+    :class="
+      menuAbierto
+        ? 'mx-[14px] bg-unique-blanco/95 rounded-t-4xl rounded-b-none md:!rounded-none md:mx-0  '
+        : scrolled
+          ? 'mx-[50px] bg-unique-blanco/95 rounded-4xl  md:!rounded-none md:mx-0 '
+          : 'mx-[15px] bg-transparent md:mx-0'
+    "
   >
+ 
     <h1
       class="text-unique-negro font-jakarta font-extrabold text-[1.25rem] leading-[1rem] tracking-normal px-[2.063rem] md:px-[0.625rem]"
     >
@@ -56,17 +62,18 @@ onUnmounted(() => {
     <!-- Menú mobile -->
     <nav
       v-if="menuAbierto"
-      class="absolute left-0 top-full flex w-full flex-col gap-6 bg-unique-blanco/95 px-[var(--padding-x)] py-8 shadow-lg md:hidden"
+      class="absolute left-0 top-full flex w-full flex-col gap-6 rounded-b-4xl bg-unique-blanco/95 px-[var(--padding-x)] py-8 shadow-lg md:hidden"
     >
       <NuxtLink
         v-for="link in navLinks"
         :key="link.href"
         :to="link.href"
-        class="font-jakarta font-semibold text-unique-negro transition-colors hover:text-unique-naranja"
+        class="font-jakarta font-semibold uppercase text-unique-negro transition-colors hover-navlinks"
         @click="menuAbierto = false"
       >
         {{ link.name }}
       </NuxtLink>
+      <BotonHablemos class="w-[6.8rem] mt-4 !text-unique-blanco" />
     </nav>
     <div class="hidden items-center gap-[2rem] md:flex">
       <NuxtLink
@@ -77,11 +84,9 @@ onUnmounted(() => {
       >
         {{ link.name }}
       </NuxtLink>
-      </div>
-      <div class="hidden md:flex md:px-[0.625rem]">
-        <BotonHablemos />
-      </div>
-      
-    
+    </div>
+    <div class="hidden md:flex md:px-[0.625rem]">
+      <BotonHablemos />
+    </div>
   </header>
 </template>
