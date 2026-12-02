@@ -107,6 +107,7 @@ body {
   color: var(--color-unique-blanco);
   background-color: #32CD32;
 }
+
 .img-gabotto-mobile {
   display: flex;
   flex-direction: column;
@@ -121,4 +122,17 @@ body {
   padding-right: var(--padding-x);
   color: var(--color-unique-blanco);
   background-color: #32CD32;
+}
+@media (min-width: 1024px) {
+  .resultado-gabotto {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+@media (min-width: 1024px) {
+  .hero-gabotto {
+    padding-left: 8rem;
+    padding-right: 8rem;
+  }
+
 }

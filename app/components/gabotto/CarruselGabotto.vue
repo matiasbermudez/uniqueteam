@@ -13,6 +13,10 @@ const pages = [
   '/carruseltest.webp',
   '/carruseltest.webp',
   '/carruseltest.webp',
+  '/carruseltest.webp',
+  '/carruseltest.webp',
+  '/carruseltest.webp',
+  '/carruseltest.webp',
 ]
 </script>
 
@@ -23,6 +27,7 @@ const pages = [
       :slides-per-view="'auto'"
       :space-between="32"
       :loop="true"
+      
       :speed="5000"
       :free-mode="{
         enabled: true,
@@ -31,7 +36,7 @@ const pages = [
       :autoplay="{
         delay: 0,
         disableOnInteraction: false,
-        pauseOnMouseEnter: true
+        pauseOnMouseEnter: true,
       }"
       :grab-cursor="true"
     >
@@ -40,7 +45,7 @@ const pages = [
         :key="index"
         class="page-slide"
       >
-        <img
+        <NuxtImg
           :src="page"
           :alt="`Página ${index + 1}`"
         />
@@ -53,7 +58,7 @@ const pages = [
 .pages-section {
   width: 100%;
   overflow: hidden;
-  background: #080808;
+  background: var(--color-unique-negro);
   padding: 4.813rem 0;
 }
 
@@ -70,8 +75,18 @@ const pages = [
   border-radius: 10px;
 }
 
-/* Movimiento constante, sin aceleraciones */
+/* Movimiento constante */
 :deep(.swiper-wrapper) {
   transition-timing-function: linear !important;
+}
+@media (min-width: 1024px) {
+  .page-slide {
+    width: 17.625rem;   
+    height: 33rem;      
+  }
+  .pages-section {
+    padding: 7rem 0;
+    background: #32CD32;
+  }
 }
 </style>
