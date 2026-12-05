@@ -58,4 +58,10 @@ const socialLinks = [
   { nombre: 'YouTube', url: 'https://youtube.com/', imagen: 'youtube' },
   { nombre: 'X', url: 'https://x.com/', imagen: 'x' }
 ]
-export { navLinks, homeServicios, homeTrabajos, socialLinks };
+
+const NosotrosLinkedIn = [
+  { nombre: 'David Schiro', linkedin: 'david-schiro' , descripcion: 'Fundador y programador principal en UniqueTeam, ultra derecha, amante del ping pong' },
+  { nombre: 'SanLean Padelista', linkedin: 'san-lean-padelista' , descripcion: 'Diseñador en UniqueTeam y amante del padel, solo juega padel y diseña interfaces.' },
+  { nombre: 'Matias Bermudez', linkedin: 'matias-bermudez' , descripcion: 'Descripción del miembro del equipo mas inutil, odia los gatos y a todo lo que tenga que ver con ellos y los bosteros' }
+]
+export { navLinks, homeServicios, homeTrabajos, socialLinks, NosotrosLinkedIn };

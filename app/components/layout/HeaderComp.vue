@@ -22,7 +22,7 @@ onUnmounted(() => {
 
 <template>
   <header
-    class="sticky top-5 z-50 mb-4 py-[0.875rem] flex justify-between items-center transition-all duration-300 ease-in-out header-mobile md:flex md:justify-between  md:top-0  bg-unique-blanco/95 rounded-4xl md:rounded-none  "
+    class="sticky top-5 z-50 mb-4 py-[0.875rem] flex justify-between items-center transition-all duration-300 ease-in-out  md:flex md:justify-between  md:top-0 md:mb-0  bg-unique-blanco/95 rounded-4xl md:rounded-none  "
     :class="
       menuAbierto
         ? 'mx-[14px] bg-unique-blanco/95 rounded-t-4xl rounded-b-none md:!rounded-none md:mx-0  '

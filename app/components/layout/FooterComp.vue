@@ -54,7 +54,7 @@ import { socialLinks } from "~/assets/constants";
       <div class="flex justify-between md:max-w-[70%]">
         <NuxtLink v-for="link in socialLinks" :key="link.nombre" :to="link.url">
           <img
-            :src="`/${link.imagen}.png`"
+            :src="`/${link.imagen}.webp`"
             :alt="link.nombre"
             class="max-w-[2.5rem] md:max-w-[1.875rem]"
           />
