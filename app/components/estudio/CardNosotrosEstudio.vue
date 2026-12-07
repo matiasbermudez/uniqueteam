@@ -15,12 +15,12 @@ const soloNombre = computed(() => {
 
 <template>
   <article
-    class="w-full bg-unique-blanco text-unique-negro px-[var(--padding-x)]  py-[3.313rem] border-t-3"
+    class="w-full bg-unique-blanco text-unique-negro   py-[3.313rem] border-t-3"
   >
 
     <NuxtImg :src="`/${soloNombre}.webp`" :alt="`Imagen de ${props.nombre}`" class="w-full min-h-[22.5rem] rounded-2xl" />
 
-    <div class="pt-[1.438rem] text-start px-[var(--padding-x)] ">
+    <div class="pt-[1.438rem] text-start ">
       <h2 class="text-[1rem] font-extrabold">{{ props.nombre }}</h2>
       <p class="text-[1rem] text-[#64676D] pb-[1.25rem] font-medium">{{ props.descripcion }}</p>
       <a
