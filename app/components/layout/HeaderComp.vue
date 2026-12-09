@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref, onMounted, onUnmounted } from "vue";
+import { NuxtLink } from "#components";
 import { navLinks } from "~/assets/constants";
 import BotonHablemos from "~/components/utilities/BotonHablemos.vue";
 const menuAbierto = ref(false);
@@ -35,10 +36,12 @@ onUnmounted(() => {
     <h1
       class="text-unique-negro font-jakarta font-extrabold text-[1.25rem] leading-[1rem] tracking-normal px-[2.063rem] md:px-[0.625rem]"
     >
+    <NuxtLink to="/" class=" pointer"> 
       <span class="text-unique-naranja">U</span>nique<span
         class="text-unique-naranja"
         >T</span
       >eam
+    </NuxtLink>
     </h1>
 
     <button

@@ -8,8 +8,8 @@ import CardNosotrosEstudio from './CardNosotrosEstudio.vue'
         <h2 class="text-[1.4rem] text-unique-negro font-extrabold leading-[1.2]  pb-[2.5rem] lg:text-[2.8rem] lg:text-center  lg:px-[var(--padding-x-desktop)] lg:pb-0  ">
             Detrás de cada solución, hay personas que la hacen posible.
         </h2>
-        <article>
-              <article class="text-unique-negro lg:flex lg:justify-between lg:border-t-3  lg:mx-[var(--padding-x-desktop)] lg:mt-[3.75rem]   ">
+       
+            <article class="text-unique-negro lg:flex lg:justify-between lg:border-t-3  lg:mx-[var(--padding-x-desktop)] lg:mt-[3.75rem]  lg:pb-[4rem]  ">
               <div class="text-[1rem] pt-[1.438rem] flex flex-col items-start font-extrabold border-t-3 leading-[1] lg:border-none lg:pt-[3.125rem] lg:flex-row lg:gap-1">
                 <h2 >POR QUÉ</h2>
                 <h2>UNIQUETEAM</h2>
@@ -24,17 +24,16 @@ import CardNosotrosEstudio from './CardNosotrosEstudio.vue'
               </div>
               
             </article>
-        </article>    
-        <article>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-[2rem] pt-[2rem] pb-[7.5rem]">
+            
+        <article class="flex flex-col gap-[2rem] pt-[2rem] pb-[7.5rem] lg:px-[var(--padding-x-desktop)] lg:pb-[17.75rem]">
             <CardNosotrosEstudio
               v-for="(miembro, index) in NosotrosLinkedIn"
               :key="index"
               :nombre="miembro.nombre"
               :descripcion="miembro.descripcion"
               :linkedin="miembro.linkedin"
+              :reverse="index % 2 !== 0"
             />
-          </div>
         </article>
     </article>
 </template>

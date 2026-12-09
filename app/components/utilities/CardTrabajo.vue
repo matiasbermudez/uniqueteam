@@ -22,8 +22,8 @@ defineProps<{
         <ul class="flex gap-2 text-unique-gris text-[0.75rem] md:hidden">
           <li v-for="tecnologia in trabajo.tecnologias" :key="tecnologia">{{ tecnologia }}</li>
         </ul>
-        <NuxtLink :to="trabajo.link" class="text-unique-naranja text-end hover:text-unique-gris text-[0.75rem] md:hidden">Ver Proyecto</NuxtLink>
-        <NuxtLink :to="trabajo.link" class="bg-unique-naranja text-unique-negro font-bold min-w-[4rem] min-h-[2rem] md:flex md:justify-center md:items-center rounded-4xl text-[0.85rem] hidden">Ver</NuxtLink>
+        <NuxtLink :to="trabajo.link" class="text-unique-naranja text-end hover:text-unique-gris text-[0.75rem] md:hidden ">Ver Proyecto</NuxtLink>
+        <NuxtLink :to="trabajo.link" class="bg-unique-naranja text-unique-negro font-bold min-w-[4rem] min-h-[2rem] md:flex md:justify-center md:items-center rounded-4xl text-[0.85rem] hidden  hover:text-unique-blanco hover:scale-[105%] transition-all duration-200 ease-in-out ">Ver</NuxtLink>
       </li>
     </ul>
   </article>

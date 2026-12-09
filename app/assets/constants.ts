@@ -1,6 +1,6 @@
 const navLinks = [
-  { name: "Proyectos", href: "/proyectos" },
-  { name: "Servicios", href: "/servicios" },
+  { name: "Proyectos", href: "/gabotto" },
+  { name: "Servicios", href: "/" },
   { name: "Estudio", href: "/estudio" },
 ];
 
@@ -32,7 +32,7 @@ const homeTrabajos = [
     titulo: "Joaquin Gabotto",
     descripcion: "Se ha trabajado en el rediseño visual y el sistema de diseño de la plataforma de monetización para creadores de referencia, con especial atención a la comunidad y  la distribución de contenido.",
     imagen: "/joaquin-gabotto.webp",
-    link: "/joaquin-gabotto",
+    link: "/gabotto",
     tecnologias: ["Figma", "React", "Next.js"]
   },
   {
