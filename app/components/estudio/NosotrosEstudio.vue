@@ -25,7 +25,7 @@ import CardNosotrosEstudio from './CardNosotrosEstudio.vue'
               
             </article>
             
-        <article class="flex flex-col gap-[2rem] pt-[2rem] pb-[7.5rem] lg:px-[var(--padding-x-desktop)] lg:pb-[17.75rem]">
+        <article class="flex flex-col gap-[2rem] pt-[2rem] pb-[7.5rem] md:px-[var(--padding-x-desktop)] lg:pb-[17.75rem]">
             <CardNosotrosEstudio
               v-for="(miembro, index) in NosotrosLinkedIn"
               :key="index"

@@ -1,7 +1,7 @@
 <script setup lang="ts"></script>
 
 <template>
-  <article class="relative min-h-[51rem] degrade-blanco-naranja px-[var(--padding-x)] md:h-[170vh]">
+  <article class="relative min-h-[51rem]  px-[var(--padding-x)] md:h-[170vh]">
     <div class="flex flex-col gap-5 py-[2.148rem] md:text-center md:gap-[2.25rem] lg:pb-[4.625rem]">
       <div
         class="font-extrabold text-[2.75rem] leading-[2.8rem] tracking-[-0.05em] md:hidden "

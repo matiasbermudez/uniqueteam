@@ -4,11 +4,8 @@ import CarruselGabotto from "~/components/gabotto/CarruselGabotto.vue";
 import ImgGabottoMobile from "~/components/gabotto/ImgGabottoMobile.vue";
 import ResultadoGabotto from "~/components/gabotto/ResultadoGabotto.vue";
 import HeaderComp from "~/components/layout/HeaderComp.vue";
-import FooterComp from "~/components/layout/FooterComp.vue";
 import GridGabotto from "~/components/gabotto/GridGabotto.vue";
-definePageMeta({
-  layout: false,
-});
+
 </script>
 
 <template>
@@ -21,6 +18,5 @@ definePageMeta({
     <CarruselGabotto />
     <ImgGabottoMobile />
     <ResultadoGabotto />
-    <FooterComp />
   </div>
 </template>

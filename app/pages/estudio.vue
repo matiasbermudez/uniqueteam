@@ -5,13 +5,8 @@ import FilosofiaEstudio from '~/components/estudio/FilosofiaEstudio.vue'
 import QueHacemosEstudio from '~/components/estudio/QueHacemosEstudio.vue'
 import ConclusionEstudio from '~/components/estudio/ResultadoEstudio.vue'
 import NosotrosEstudio from '~/components/estudio/NosotrosEstudio.vue'
-import FooterComp from '~/components/layout/FooterComp.vue'
 
 
-
-definePageMeta({
-  layout: false,
-});
 </script>
 <template>
   <div>
@@ -23,9 +18,6 @@ definePageMeta({
         <QueHacemosEstudio />
         <NosotrosEstudio />
         <ConclusionEstudio />
-
-
-        <FooterComp />
     </div>
     
   </div>
