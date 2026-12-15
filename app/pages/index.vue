@@ -8,7 +8,7 @@ import HeaderComp from "~/components/layout/HeaderComp.vue";
 </script>
 <template>
   <main class="  ">
-    <div class="degrade-blanco-naranja rounded-b-[2rem] lg:rounded-b-[4rem] ">
+    <div class="degrade-blanco-naranja   ">
       <HeaderComp class="!mt-0" />
       <Hero />
     </div>
