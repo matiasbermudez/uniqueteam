@@ -16,5 +16,6 @@ import HeaderComp from "~/components/layout/HeaderComp.vue";
     <NuestroTrabajo />
     <ComoTrabajamos />
     <Conocenos />
+    
   </main>
 </template>

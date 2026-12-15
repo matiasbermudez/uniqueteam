@@ -27,27 +27,33 @@ const homeServicios = [
   },
 ];
 
-const homeTrabajos = [
+const uniqueTrabajos = [
   {
     titulo: "Joaquin Gabotto",
     descripcion: "Se ha trabajado en el rediseño visual y el sistema de diseño de la plataforma de monetización para creadores de referencia, con especial atención a la comunidad y  la distribución de contenido.",
     imagen: "/joaquin-gabotto.webp",
     link: "/gabotto",
-    tecnologias: ["Figma", "React", "Next.js"]
+    tecnologias: ["Figma", "React", "Next.js"],
+     color: '#32CD32',
+     ubicacion: 'Buenos Aires, Argentina'
   },
   {
     titulo: "Microsoft",
     descripcion: "Se ha trabajado en el rediseño visual y el sistema de diseño de la plataforma de monetización para creadores de referencia, con especial atención a la comunidad y  la distribución de contenido.",
     imagen: "/microsoft.webp",
     link: "/microsoft",
-    tecnologias: ["Figma", "Vue.js", "Nuxt.js"]
+    tecnologias: ["Figma", "Vue.js", "Nuxt.js"],
+    color: '#0078D4',
+    ubicacion: 'Redmond, Washington, USA'
   },
   {
     titulo: "ON3CUP",
     descripcion: "Se ha trabajado en el rediseño visual y el sistema de diseño de la plataforma de monetización para creadores de referencia, con especial atención a la comunidad y  la distribución de contenido.",
     imagen: "/on3cup.webp",
     link: "/on3cup",
-    tecnologias: ["Figma", "Vue.js", "Nuxt.js"]
+    tecnologias: ["Figma", "Vue.js", "Nuxt.js"],
+    color: '#5b3df5',
+    ubicacion: 'Buenos Aires, Argentina'
   }
 ]
 
@@ -64,4 +70,4 @@ const NosotrosLinkedIn = [
   { nombre: 'SanLean Padelista', linkedin: 'san-lean-padelista' , descripcion: 'Diseñador en UniqueTeam y amante del padel, solo juega padel y diseña interfaces.' },
   { nombre: 'Matias Bermudez', linkedin: 'matias-bermudez' , descripcion: 'Descripción del miembro del equipo mas inutil, odia los gatos y a todo lo que tenga que ver con ellos y los bosteros' }
 ]
-export { navLinks, homeServicios, homeTrabajos, socialLinks, NosotrosLinkedIn };
+export { navLinks, homeServicios, uniqueTrabajos, socialLinks, NosotrosLinkedIn };
