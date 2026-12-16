@@ -7,15 +7,14 @@ import Conocenos from "~/components/home/Conocenos.vue";
 import HeaderComp from "~/components/layout/HeaderComp.vue";
 </script>
 <template>
-  <main class="  ">
-    <div class="degrade-blanco-naranja   ">
-      <HeaderComp class="!mt-0" />
-      <Hero />
-    </div>
+  <main class="relative">
+    <div class="degrade-blanco-naranja absolute inset-x-0 top-0 h-[1000px] md:h-[1800px] -z-10" />
+    <HeaderComp class="sticky top-0 z-50 !mt-0" />
+
+    <Hero />
     <QueHacemos />
     <NuestroTrabajo />
     <ComoTrabajamos />
     <Conocenos />
-    
   </main>
 </template>

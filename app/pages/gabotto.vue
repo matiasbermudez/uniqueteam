@@ -8,15 +8,22 @@ import GridGabotto from "~/components/gabotto/GridGabotto.vue";
 
 </script>
 
-<template>
-  <div class="bg-unique-negro lg:bg-unique-blanco">
-    <div class="bg-[#32CD32] rounded-b-[2rem] lg:rounded-b-[4rem] ">
+
+   <template>
+  <main class="relative">
+   
+    <div class="sticky top-4 lg:top-0 z-50 h-0">
       <HeaderComp class="!mt-0" />
-      <HeroGabotto />
     </div>
-    <GridGabotto />
+
+      <HeroGabotto class="bg-[#32CD32] rounded-b-[2rem] lg:rounded-b-[4rem] pt-24"/>
+    
+      <GridGabotto />
+    
+
     <CarruselGabotto />
     <ImgGabottoMobile />
     <ResultadoGabotto />
-  </div>
+  </main>
 </template>
+
