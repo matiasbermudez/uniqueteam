@@ -1,6 +1,6 @@
 const navLinks = [
   { name: "Proyectos", href: "/gabotto" },
-  { name: "Servicios", href: "/" },
+  { name: "Servicios", href: "/servicios" },
   { name: "Estudio", href: "/estudio" },
 ];
 
@@ -70,4 +70,38 @@ const NosotrosLinkedIn = [
   { nombre: 'SanLean Padelista', linkedin: 'san-lean-padelista' , descripcion: 'Diseñador en UniqueTeam y amante del padel, solo juega padel y diseña interfaces.' },
   { nombre: 'Matias Bermudez', linkedin: 'matias-bermudez' , descripcion: 'Descripción del miembro del equipo mas inutil, odia los gatos y a todo lo que tenga que ver con ellos y los bosteros' }
 ]
-export { navLinks, homeServicios, uniqueTrabajos, socialLinks, NosotrosLinkedIn };
+
+
+const serviciosCards = [
+  {
+    titulo: "DISEÑO Y DESARROLLO WEB",
+    descripcion: "Nuestros diseñadores y desarrolladores colaboran para crear sitios web y productos que ofrecen experiencias de usuario y funcionalidades excepcionales. Optimizamos la visibilidad en los motores de búsqueda, garantizamos la accesibilidad y maximizamos el rendimiento.",
+    imagen: "/disenioydesarrollo1.webp",
+    items: ["Sitious Institucionales", "Landing Pages", "Tiendas online", "Diseño UX/UI", "Optimización de velocidad y SEO", "Sitios adaptados a todos los dispositivos", "Rediseño de sitios existentes"]
+  },
+  {
+    titulo: "INTEGRACIONES, AUTOMATIZACIÓN E IA",
+    descripcion: "Conectamos tu sitio con las herramientas que utilizás en tu día a día y desarrollamos funcionalidades que simplifican la operación de tu negocio. Automatizamos tareas e incorporamos inteligencia artificial donde pueda aportar valor, buscando que la tecnología se adapte a tu forma de trabajar.",
+    imagen: "/integracionia2.webp",
+    items: ["Integraciones de pagos online", "Conexión con sistemas de gestión, CRM o planillas", "Automatización de tareas repetitivas", "Funcionalidades y asistentes con IA", "Herramientas internas a medida"]
+  },
+  {
+    titulo: "ANÁLISIS Y MEJORA CONTINUA",
+    descripcion: "Conocer cómo utilizan tus clientes el sitio permite entender qué funciona y qué podemos mejorar. Implementamos herramientas de medición, analizamos la información obtenida e identificamos oportunidades para optimizar la experiencia. El objetivo es que cada mejora responda a una necesidad concreta de tu negocio.",
+    imagen: "/analisisymejora3.webp",
+    items: ["Configuración de herramientas de medición", "Seguimiento de visitas, consultas y conversiones", "Informes con conclusiones y próximos pasos", "Propuestas de mejora"]
+  },
+  {
+    titulo: "INFRAESTRUCTURA CLOUD Y MANTENIMIENTO",
+    descripcion: "Trabajamos con infraestructura en la nube para acompañar las necesidades de cada proyecto. Nos ocupamos de la configuración, el mantenimiento y las mejoras técnicas necesarias para que tu solución digital pueda seguir funcionando y evolucionando con el tiempo.",
+    imagen: "/infraestructura4.webp",
+    items: ["Hosting e infraestructura en la nube (principalmente AWS)", "Dominios, certificados SSL y correos", "Backups y monitoreo", "Actualizaciones y soporte técnico"]
+  },
+  {
+    titulo: "CONTENIDO Y REDES SOCIALES",
+    descripcion: "La comunicación de tu negocio continúa después del lanzamiento de tu sitio. Te acompañamos en la actualización de contenidos y la gestión de redes sociales, creando piezas visuales que mantengan una identidad coherente y una comunicación activa con tus clientes.",
+    imagen: "/manejoredes5.webp",
+    items: ["Actualización de contenidos del sitio", "Gestión de redes sociales", "Piezas gráficas para publicaciones"]
+  }
+]
+export { navLinks, homeServicios, uniqueTrabajos, socialLinks, NosotrosLinkedIn, serviciosCards };

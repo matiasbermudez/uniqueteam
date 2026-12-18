@@ -9,7 +9,6 @@ import NosotrosEstudio from '~/components/estudio/NosotrosEstudio.vue'
 
 </script>
 <template>
-  <div>
     <div class="bg-unique-naranja  ">
         <HeaderComp />
 
@@ -19,6 +18,4 @@ import NosotrosEstudio from '~/components/estudio/NosotrosEstudio.vue'
         <NosotrosEstudio />
         <ConclusionEstudio />
     </div>
-    
-  </div>
 </template>
