@@ -104,4 +104,27 @@ const serviciosCards = [
     items: ["Actualización de contenidos del sitio", "Gestión de redes sociales", "Piezas gráficas para publicaciones"]
   }
 ]
-export { navLinks, homeServicios, uniqueTrabajos, socialLinks, NosotrosLinkedIn, serviciosCards };
+
+const pasosHome = [
+  {
+    numero: '01',
+    titulo: 'Primero, escuchamos',
+    descripcion: 'Queremos entender dónde estás y hacia dónde querés ir. Antes de proponer herramientas, identificamos qué necesitás y qué conviene resolver aquí.',
+  },
+  {
+    numero: '02',
+    titulo: 'Diseñamos y construimos',
+    descripcion: 'Organizamos el trabajo por etapas y compartimos los avances con vos. Así podemos revisar el rumbo del proyecto y mantener cada decisión alineada con los objetivos que definimos juntos.',
+  },
+  {
+    numero: '03',
+    titulo: 'Probamos y validamos',
+    descripcion: 'Antes del lanzamiento, probamos el sitio y sus funcionalidades junto a vos. Tu participación nos ayuda a comprobar que la experiencia sea clara y que todo responda a lo que necesitás.',
+  },
+  {
+    numero: '04',
+    titulo: 'Lanzamos, medimos y mejoramos',
+    descripcion: 'Una vez que el proyecto está en marcha, acompañamos de cerca esta etapa inicial, en la que tus clientes empiezan a usarlo. Observamos cómo funciona, analizamos los primeros resultados y brindamos el soporte necesario.',
+  },
+]
+export { navLinks, homeServicios, uniqueTrabajos, socialLinks, NosotrosLinkedIn, serviciosCards, pasosHome };

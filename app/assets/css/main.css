@@ -10,8 +10,10 @@
   --font-jakarta: "Plus Jakarta Sans", sans-serif;
 
   --padding-x: 0.9375rem; /* 15px Mobile */
-  --padding-x-desktop: 8.125rem; /* 130px Desktop */
+  --padding-x-tablet: 8.125rem; /* 130px Tablet */
+  --padding-x-desktop: 23.125rem; /* 370px Desktop */
 }
+
 
 :root {
   --color-unique-naranja: #F5900D;
@@ -50,15 +52,11 @@ body {
     var(--color-unique-naranja) 100%
   );
 }
-.servicios-lista {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 0;
-  margin: 0;
-  list-style: none;
-}
 
+.numero-outline {
+  -webkit-text-stroke: 1.5px #f58a1f; /* tu naranja */
+  color: transparent;
+}
 .servicios-lista li {
   min-width: 0;
 }
